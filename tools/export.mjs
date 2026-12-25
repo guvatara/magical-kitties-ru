@@ -6,14 +6,26 @@ import fs from 'node:fs';
 
 const PACKS = '/home/guvatara/foundrynewdata/Data/systems/magical-kitties/packs';
 const WORK = '/home/guvatara/projects/mk-ru-compendium/work';
+// Строка «на английском»: латиницы заметно больше, чем кириллицы (слово/фраза),
+// либо латиницы >= 20 знаков и кириллицы меньше половины (смешанный текст).
+const needs = (s) => {
+  if (typeof s !== 'string') return false;
+  const lat = (s.match(/[A-Za-z]/g) || []).length;
+  const cyr = (s.match(/[А-Яа-яЁё]/g) || []).length;
+  if (lat < 2 || s.trim().length < 2) return false;
+  if (cyr === 0) return true;
+  if (lat >= 20 && cyr < lat * 0.5) return true;
+  // короткие подписи/имена: «Chemical Spill — ранг 3»
+  return s.length < 90 && lat >= 3 && cyr <= lat * 0.5;
+};
+const isText = needs;
 const hasCyr = (s) => /[А-Яа-яЁё]/.test(s || '');
-const isText = (s) => typeof s === 'string' && /[A-Za-z]{2,}/.test(s) && s.trim().length > 1;
 
 function units(key, doc) {
   const out = [];
   const add = (kind, strs) => {
     const strings = {};
-    for (const [k, v] of Object.entries(strs)) if (isText(v) && !hasCyr(v)) strings[k] = v;
+    for (const [k, v] of Object.entries(strs)) if (needs(v)) strings[k] = v;
     if (Object.keys(strings).length) out.push({ key, kind, docName: doc.name, strings });
   };
   if (key.startsWith('!journal.pages!')) add('page', { name: doc.name, content: doc.text?.content });

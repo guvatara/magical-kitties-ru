@@ -42,9 +42,9 @@ node tools/export.mjs          # сводка: сколько строк/зна�
 | rb-disasters | Катастрофы (книга правил) | 6 518 | готово |
 | rb-foes | Враги (книга правил) | 30 786 | готово |
 | rc-locations | Локации Ривер-Сити | 24 227 | готово |
+| rc-foes / rc-disasters / rc-problems / rc-cast | Враги, катастрофы, Проблемы, персонажи Ривер-Сити | 9 777 / 5 965 / 12 096 / 13 509 | готово |
 | rc-adventure | Приключение Save the Library! | 51 929 | готово |
-| rc-foes / rc-disasters / rc-problems / rc-cast | Ривер-Сити | 9 777 / 5 965 / 7 553 / 461 | следующий |
-| pu-rules | Power Up! | 85 375 | |
+| pu-rules | Power Up! | 85 375 | следующий |
 | ai-*, wo-*, mc-*, kn-*, fa-* | остальные книги | ~450 000 | |
 
 Полная картина — `node tools/export.mjs` без аргументов.
