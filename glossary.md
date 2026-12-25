@@ -143,4 +143,4 @@
 | The Blue Lady / The Keening / King’s Steed / Montgomery Poltergeist | Синяя Дама / Завывание / Королевский скакун / Полтергейст Монтгомери |
 | The Duchess (paddleboat) | «Герцогиня» (колёсный пароход) |
 | Mice Resistance | Мышиное Сопротивление |
-| snipe/«малагрим» (malagrym) | малагрим |
+| malagrym | малагрим |
