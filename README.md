@@ -1,0 +1,50 @@
+# Перевод компендиумов Magical Kitties на русский
+
+Система: `/home/guvatara/foundrynewdata/Data/systems/magical-kitties` (прод), репо-копия `/home/guvatara/git/magical-kitties`.
+
+## Что уже переведено
+
+Правила/листы интерфейса — в `lang/ru.json`. Паки `talents`, `powers`, `flaws`, `pu-powers` — переведены (двуязычно: RU + EN под `<hr />`, у предметов `flags.bilingual`).
+
+Остальные паки (приключения, локации, враги, катастрофы, проблемы, персонажи) — на английском; их и переводим.
+
+## Конвейер
+
+```
+node tools/export.mjs <pack>   # → work/<pack>.json: ключи LevelDB + англ. строки без кириллицы
+# перевод пишется в work/<pack>.ru.json: { "<key>": { "name": "...", "notes": "...", ... } }
+node tools/apply.mjs <pack>    # бэкап пака в backups/ и запись перевода в LevelDB
+node tools/export.mjs          # сводка: сколько строк/знаков осталось
+```
+
+- Скрипты требуют `classic-level`; `node_modules` в проекте — симлинк на `/home/guvatara/foundry/node_modules`.
+- `apply.mjs` ставит `flags.mkRu = true` на переведённые документы.
+- Перевод замещает английский текст (оригинал остаётся в `work/<pack>.json` и в истории git).
+- После записи в паки **перезапустить Foundry** (`pm2 restart foundry`), иначе он отдаёт старые данные паков.
+- Откат: `backups/<pack>-<время>/` → `cp -a` обратно в `packs/`.
+
+## Поля, которые переводятся
+
+- `!actors!` (foe, disaster): `name`, `category`, `reactions`, `notes`, `ingredients`, `difficulty.note` (`note`).
+- `!journal!` / `!folders!` (JournalEntry): `name`.
+- `!journal.pages!` (страницы журналов): `name`, `text.content` (HTML).
+- `!items!`: `name`, `description`.
+
+## Порядок работы
+
+1. Экспортировать пак, перевести целиком (термины — `glossary.md`), применить, проверить `export.mjs` (0 строк).
+2. Затем следующий пак. В `backups/` после применения — точки отката.
+
+## Статус
+
+| пак | что это | объём (знаков) | статус |
+|---|---|---|---|
+| rb-disasters | Катастрофы (книга правил) | 6 518 | готово (v0.42.0) |
+| rb-foes | Враги (книга правил) | 30 786 | следующий |
+| rc-locations | Локации Ривер-Сити | 24 227 | |
+| rc-adventure | Приключение Save the Library! | 51 929 | |
+| rc-foes / rc-disasters / rc-problems / rc-cast | Ривер-Сити | 9 777 / 5 965 / 7 553 / 461 | |
+| pu-rules | Power Up! | 85 375 | |
+| ai-*, wo-*, mc-*, kn-*, fa-* | остальные книги | ~450 000 | |
+
+Полная картина — `node tools/export.mjs` без аргументов.

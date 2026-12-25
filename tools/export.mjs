@@ -1,0 +1,59 @@
+// Экспорт текстов паков magical-kitties для перевода.
+// Запуск: cd /home/guvatara/projects/mk-ru-compendium && node tools/export.mjs <pack> [<pack>...]
+// Без аргументов — сводка по всем пакам.
+import { ClassicLevel } from 'classic-level';
+import fs from 'node:fs';
+
+const PACKS = '/home/guvatara/foundrynewdata/Data/systems/magical-kitties/packs';
+const WORK = '/home/guvatara/projects/mk-ru-compendium/work';
+const hasCyr = (s) => /[А-Яа-яЁё]/.test(s || '');
+const isText = (s) => typeof s === 'string' && /[A-Za-z]{2,}/.test(s) && s.trim().length > 1;
+
+function units(key, doc) {
+  const out = [];
+  const add = (kind, strs) => {
+    const strings = {};
+    for (const [k, v] of Object.entries(strs)) if (isText(v) && !hasCyr(v)) strings[k] = v;
+    if (Object.keys(strings).length) out.push({ key, kind, docName: doc.name, strings });
+  };
+  if (key.startsWith('!journal.pages!')) add('page', { name: doc.name, content: doc.text?.content });
+  else if (key.startsWith('!journal!')) add('journal', { name: doc.name });
+  else if (key.startsWith('!folders!')) add('folder', { name: doc.name });
+  else if (key.startsWith('!actors!')) {
+    const f = doc.system || {};
+    add('actor', { name: doc.name, category: f.category, reactions: f.reactions, notes: f.notes, ingredients: f.ingredients, note: f.difficulty?.note });
+  } else if (key.startsWith('!items!')) add('item', { name: doc.name, description: doc.system?.description });
+  else if (key.startsWith('!scenes!')) add('scene', { name: doc.name });
+  return out;
+}
+
+async function scan(pack) {
+  const db = new ClassicLevel(`${PACKS}/${pack}`, { keyEncoding: 'utf8', valueEncoding: 'utf8' });
+  await db.open();
+  const list = [];
+  for await (const [k, v] of db.iterator()) {
+    if (!k.startsWith('!')) continue;
+    list.push(...units(k, JSON.parse(v)));
+  }
+  await db.close();
+  return list;
+}
+
+const args = process.argv.slice(2);
+if (!args.length) {
+  let rows = [];
+  for (const p of fs.readdirSync(PACKS).sort()) {
+    const u = await scan(p);
+    const chars = u.reduce((a, x) => a + Object.values(x.strings).join('').length, 0);
+    const done = fs.existsSync(`${WORK}/${p}.ru.json`) ? Object.keys(JSON.parse(fs.readFileSync(`${WORK}/${p}.ru.json`, 'utf8'))).length : 0;
+    rows.push({ pack: p, units: u.length, chars, translated: done });
+  }
+  rows.sort((a, b) => b.chars - a.chars);
+  for (const r of rows) console.log(`${r.pack.padEnd(13)} ${String(r.units).padStart(4)} строк  ${String(r.chars).padStart(7)} зн.  перевод: ${r.translated}/${r.units}`);
+} else {
+  for (const p of args) {
+    const u = await scan(p);
+    fs.writeFileSync(`${WORK}/${p}.json`, JSON.stringify(u, null, 1));
+    console.log(`${p}: ${u.length} строк → work/${p}.json`);
+  }
+}
