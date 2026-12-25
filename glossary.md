@@ -144,3 +144,11 @@
 | The Duchess (paddleboat) | «Герцогиня» (колёсный пароход) |
 | Mice Resistance | Мышиное Сопротивление |
 | malagrym | малагрим |
+
+## «Спасти библиотеку!» (rc-adventure)
+
+- portal tome — **том-портал**; mini-dimension — **мини-измерение**; Lobby Display — **витрина в холле**; Display Council — **Совет Витрины**; Red Display — **Красная витрина**; vortex power — **сила вихря**; talking book — **говорящая книга**.
+- Королевства: Biographies — **Биографии**; Children’s Room — **Детский зал**; Fantasy & Sci-Fi — **Фэнтези и фантастика**; Natural Science — **Естественные науки**.
+- Имена: Preeti Bachchan — **Прити Баччан**; Erick — **Эрик**; Amy — **Эми**; Frau Hexe — **фрау Хексе**; Cici/Bibi/Riri — **Сиси/Биби/Рири**; Hades/Persephone — **Аид/Персефона**.
+- Говорящие книги зовём «Название» (Автор): The Emperor’s New Clothes — «Новое платье короля» (Ханс Кристиан Андерсен); Frankenstein — «Франкенштейн» (Мэри Шелли); Ramesses The Great — «Рамзес Великий» (Дарья Аббаси); The Once and Future King — «Король былого и грядущего» (Т. Х. Уайт); Greek Myths — «Греческие мифы» (Ник Димитри); Hansel and Gretel — «Гензель и Гретель» (братья Гримм); The Dinosaur Guide — «Путеводитель по динозаврам» (Алан Грант); The End of Al Capone — «Конец Аль Капоне» (Альфонсо Несс); The Real Blackbeard — «Настоящий Черная Борода» (Люк Левин); Secrets Of The Universe — «Тайны Вселенной» (Джейн Керр); Advanced Chemistry — «Продвинутая химия» (Мария Аньези); Backyard Biology — «Биология заднего двора» (Сиф Клаузен); The Return Of Sherlock Holmes — «Возвращение Шерлока Холмса» (Артур Конан Дойл); Young Poems — «Юные стихи» (Зои Джонс); Bird Watcher’s Field Guide — «Полевой определитель птиц» (Джон Лоуренс).
+- Имя говорящей книги, ставшее для русской фразы подлежащим мужского/среднего рода, согласуется с «книгой»/названием (Франкенштейн — она; «Новое платье короля» — он).
