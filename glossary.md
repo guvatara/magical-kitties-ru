@@ -75,3 +75,72 @@
 | Really Little Alien | Совсем маленький пришелец |
 | Big Alien | Большой пришелец |
 | Really Big Alien | Очень большой пришелец |
+
+## Ривер-Сити: места
+
+| EN | RU |
+|---|---|
+| River City | Ривер-Сити |
+| Lawnwood | Лонвуд |
+| Green Hills Housing Development | Жилой квартал Грин-Хиллс |
+| On the River | На реке |
+| Town Square | Городская площадь |
+| The Outskirts | Окраины |
+| Pill Hill | Пилл-Хилл |
+| Meadowlands (junior high / high school) | Медоулендс (средняя / старшая школа) |
+| Hawthorne Beach | Пляж Хоторн |
+| Clock Tower | Часовая башня |
+| Ironside Motel | Мотель «Айронсайд» |
+| Stefan’s Garage | Мастерская Стефана |
+| Stone Circle Restaurant | Ресторан «Каменный круг» |
+| Mayor’s House | Дом мэра |
+| Cliffside Hospital | Больница «Клиффсайд» |
+| Tripod Rock | Камень-треножник |
+| Montgomery Castle / Montgomery Bridge / Montgomery Hotel | Замок / мост / отель «Монтгомери» |
+| Mermaid Fountain | Фонтан русалок |
+| Poole Observatory (John H. Poole) | Обсерватория Пула (Джона Х. Пула) |
+| Lawnwood Elementary School | Начальная школа Лонвуда |
+| Danbury’s Antiques Shop | Антикварный магазин Дэнбери |
+| River City Dump | Свалка Ривер-Сити |
+| Rainbow Rocks | Радужные скалы |
+| Dewberry Park | Парк Дьюберри |
+| Gamer’s Den | Логово геймера |
+| River City Public Library | Публичная библиотека Ривер-Сити |
+| Macavity’s Sweet Shop | Кондитерская Макавити |
+| Watts Dam | Дамба Уоттс |
+| River City Power Plant | Электростанция Ривер-Сити |
+| Mischiefs Toy Store | Магазин игрушек «Проказы» |
+| Meteor Crater | Кратер метеорита |
+| Dinosaur Cavern | Пещера динозавров |
+| Mansions of Pill Hill | Особняки Пилл-Хилла |
+| Cook Mansion / Hawthorne Manor / The Turret | Особняк Кука / Усадьба Хоторн / Турель |
+| Wreck of the Duchess | Обломки «Герцогини» |
+| Bluebook Sawmill | Лесопилка «Блубук» |
+| Union Chemical Plant | Химзавод «Юнион» |
+| The Ever-changing House | Вечно меняющийся дом |
+| The Fairy Forest That Once Was | Фейский лес, что здесь был |
+| The Big Adventure | «Большое приключение» |
+
+## Ривер-Сити: люди и духи
+
+| EN | RU |
+|---|---|
+| Agatha Downs | Агата Даунс |
+| Sebastian Hawthorne / Magus | Себастьян Хоторн / Магус |
+| Preeti | Прити |
+| Richard & Daniel Troy-Stevens | Ричард и Дэниел Трой-Стивенс |
+| Victor & Madeleine Danbury, Mikayla, Grandpa Leon | Виктор и Мадлен Дэнбери, Микайла, дедушка Леон |
+| Jim Fenks / Attila | Джим Фенкс / Аттила |
+| Morgan Rees / Mythbuster | Морган Риз / Мифобой |
+| Wooster | Вустер |
+| Lilith | Лилит |
+| Felicia Montgomery / Carleigh | Фелиция Монтгомери / Карли |
+| Stanford Montgomery | Стэнфорд Монтгомери |
+| Malik Haddad / Skathi / Nicnevin / Gianni Craig | Малик Хаддад / Скати / Никневин / Джанни Крейг |
+| Mackenzie Jefferson / Raven of the North | Макензи Джефферсон / Северный Ворон |
+| Dr. Philip Hall, Dr. Lois Pickett, Belinda Pickett-Hall | доктор Филип Холл, доктор Лоис Пикетт, Белинда Пикетт-Холл |
+| Patrick Compton | Патрик Комптон |
+| The Blue Lady / The Keening / King’s Steed / Montgomery Poltergeist | Синяя Дама / Завывание / Королевский скакун / Полтергейст Монтгомери |
+| The Duchess (paddleboat) | «Герцогиня» (колёсный пароход) |
+| Mice Resistance | Мышиное Сопротивление |
+| snipe/«малагрим» (malagrym) | малагрим |
