@@ -19,8 +19,8 @@ const needs = (s) => {
   return s.length < 90 && lat >= 3 && cyr <= lat * 0.5;
 };
 const isText = needs;
-// Паки без текста для перевода: комикс — только картинки-страницы, сверка.
-const SKIP = new Set(['comic-big']);
+// Паки без текста для перевода: комикс и ГМ-кит — только картинки-страницы.
+const SKIP = new Set(['comic-big', 'gm-kit']);
 const hasCyr = (s) => /[А-Яа-яЁё]/.test(s || '');
 
 function units(key, doc) {

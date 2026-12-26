@@ -1,0 +1,298 @@
+[
+ {
+  "key": "!journal.pages!2ZjSSXjY4kp7s4vb.Ep89a3NPVEtEEUA3",
+  "kind": "page",
+  "docName": "Внешняя сторона",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/screen-outer.jpg\" alt=\"Внешняя сторона\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!2ZjSSXjY4kp7s4vb.Udfww5Jw2LttIWf8",
+  "kind": "page",
+  "docName": "Внутренняя сторона",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/screen-inner.jpg\" alt=\"Внутренняя сторона\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!6pKJB8LIKI4Hq4em.lGQKhxRS6CxOKcwU",
+  "kind": "page",
+  "docName": "Лист персонажа — стр. 1",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/ru-sheets/character-sheet-1.jpg\" alt=\"Лист персонажа — стр. 1\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!6pKJB8LIKI4Hq4em.qJFVnHmFzcpBP4ds",
+  "kind": "page",
+  "docName": "Лист персонажа — стр. 2",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/ru-sheets/character-sheet-2.jpg\" alt=\"Лист персонажа — стр. 2\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!6pnZ5pw20EVybdIM.x931XUYkbE3cCbsU",
+  "kind": "page",
+  "docName": "Шпаргалка ведущего",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/ru-sheets/gm-sheet.jpg\" alt=\"Шпаргалка ведущего\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!AqnkcESaBw1xyo2V.Enc8LYcwActDX9JK",
+  "kind": "page",
+  "docName": "Оборотная сторона",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/colors-back.jpg\" alt=\"Оборотная сторона\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!AqnkcESaBw1xyo2V.S7MCc99jmBbdkDVL",
+  "kind": "page",
+  "docName": "Лицевая сторона",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/colors-front.jpg\" alt=\"Лицевая сторона\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!T8uTGhHGpjeOjnHf.7vWDrsvyo6GiJUi0",
+  "kind": "page",
+  "docName": "Стр. 1",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/ru-sheets/tokens-1.jpg\" alt=\"Стр. 1\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!T8uTGhHGpjeOjnHf.u89D7WjNAL63q12Z",
+  "kind": "page",
+  "docName": "Стр. 2",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/ru-sheets/tokens-2.jpg\" alt=\"Стр. 2\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!cVXcmJcBIaihsEqN.216AbpKIH9nt0PTM",
+  "kind": "page",
+  "docName": "Стр. 26",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/workbook-26.jpg\" alt=\"Стр. 26\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!cVXcmJcBIaihsEqN.7oA2sPF0iHZXzHZo",
+  "kind": "page",
+  "docName": "Стр. 6",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/workbook-06.jpg\" alt=\"Стр. 6\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!cVXcmJcBIaihsEqN.9gMra7HWcFWwnqpv",
+  "kind": "page",
+  "docName": "Стр. 24",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/workbook-24.jpg\" alt=\"Стр. 24\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!cVXcmJcBIaihsEqN.9gufvgOsI9TaqMIo",
+  "kind": "page",
+  "docName": "Стр. 19",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/workbook-19.jpg\" alt=\"Стр. 19\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!cVXcmJcBIaihsEqN.BSvS9A8KrOzP3d5B",
+  "kind": "page",
+  "docName": "Стр. 25",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/workbook-25.jpg\" alt=\"Стр. 25\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!cVXcmJcBIaihsEqN.F5mkoICar0BystWi",
+  "kind": "page",
+  "docName": "Стр. 20",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/workbook-20.jpg\" alt=\"Стр. 20\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!cVXcmJcBIaihsEqN.G7LSAh63eIo7FT2d",
+  "kind": "page",
+  "docName": "Стр. 4",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/workbook-04.jpg\" alt=\"Стр. 4\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!cVXcmJcBIaihsEqN.GdnjjpeIOv3ttPDr",
+  "kind": "page",
+  "docName": "Стр. 3",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/workbook-03.jpg\" alt=\"Стр. 3\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!cVXcmJcBIaihsEqN.HvEnDOsdsQ3p09yT",
+  "kind": "page",
+  "docName": "Стр. 13",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/workbook-13.jpg\" alt=\"Стр. 13\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!cVXcmJcBIaihsEqN.IdesTaYVVSAk4RfE",
+  "kind": "page",
+  "docName": "Стр. 1",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/workbook-01.jpg\" alt=\"Стр. 1\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!cVXcmJcBIaihsEqN.JQms9JYaUK4HmWTZ",
+  "kind": "page",
+  "docName": "Стр. 27",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/workbook-27.jpg\" alt=\"Стр. 27\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!cVXcmJcBIaihsEqN.QrTUjRYPiFnvfV65",
+  "kind": "page",
+  "docName": "Стр. 5",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/workbook-05.jpg\" alt=\"Стр. 5\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!cVXcmJcBIaihsEqN.RHnJmQHvQNxdemuE",
+  "kind": "page",
+  "docName": "Стр. 18",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/workbook-18.jpg\" alt=\"Стр. 18\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!cVXcmJcBIaihsEqN.T1wMChGz7r4ny7yt",
+  "kind": "page",
+  "docName": "Стр. 10",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/workbook-10.jpg\" alt=\"Стр. 10\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!cVXcmJcBIaihsEqN.TGNdTY3ugvFPqTzW",
+  "kind": "page",
+  "docName": "Стр. 15",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/workbook-15.jpg\" alt=\"Стр. 15\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!cVXcmJcBIaihsEqN.VulRnyPhRf29OsqR",
+  "kind": "page",
+  "docName": "Стр. 22",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/workbook-22.jpg\" alt=\"Стр. 22\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!cVXcmJcBIaihsEqN.X503U9YzhxS1uy7U",
+  "kind": "page",
+  "docName": "Стр. 16",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/workbook-16.jpg\" alt=\"Стр. 16\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!cVXcmJcBIaihsEqN.X9Q8oLKX007hvTnN",
+  "kind": "page",
+  "docName": "Стр. 2",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/workbook-02.jpg\" alt=\"Стр. 2\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!cVXcmJcBIaihsEqN.b6IRgvJu4mWPyoSE",
+  "kind": "page",
+  "docName": "Стр. 11",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/workbook-11.jpg\" alt=\"Стр. 11\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!cVXcmJcBIaihsEqN.bSXYNcNeEeHbZTza",
+  "kind": "page",
+  "docName": "Стр. 14",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/workbook-14.jpg\" alt=\"Стр. 14\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!cVXcmJcBIaihsEqN.dP9n2fnMYzDroorQ",
+  "kind": "page",
+  "docName": "Стр. 23",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/workbook-23.jpg\" alt=\"Стр. 23\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!cVXcmJcBIaihsEqN.ffeRm9xQVUtKnA0O",
+  "kind": "page",
+  "docName": "Стр. 21",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/workbook-21.jpg\" alt=\"Стр. 21\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!cVXcmJcBIaihsEqN.fjpou7FBQURUnmwO",
+  "kind": "page",
+  "docName": "Стр. 9",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/workbook-09.jpg\" alt=\"Стр. 9\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!cVXcmJcBIaihsEqN.ln8oZcrBE9FtAqH9",
+  "kind": "page",
+  "docName": "Стр. 7",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/workbook-07.jpg\" alt=\"Стр. 7\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!cVXcmJcBIaihsEqN.qLO56n2TL07OJtFV",
+  "kind": "page",
+  "docName": "Стр. 8",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/workbook-08.jpg\" alt=\"Стр. 8\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!cVXcmJcBIaihsEqN.r3LF7AQE9Yh6IN8l",
+  "kind": "page",
+  "docName": "Стр. 17",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/workbook-17.jpg\" alt=\"Стр. 17\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!cVXcmJcBIaihsEqN.w3fBRDnz9Pyrp04g",
+  "kind": "page",
+  "docName": "Стр. 12",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/workbook-12.jpg\" alt=\"Стр. 12\"></p>"
+  }
+ },
+ {
+  "key": "!journal.pages!cVXcmJcBIaihsEqN.ygbeOLYwqm5mvZjW",
+  "kind": "page",
+  "docName": "Стр. 28",
+  "strings": {
+   "content": "<p><img src=\"systems/magical-kitties/assets/gm-kit/workbook-28.jpg\" alt=\"Стр. 28\"></p>"
+  }
+ }
+]
