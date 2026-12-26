@@ -81,3 +81,9 @@ node tools/export.mjs          # сводка: сколько строк/зна�
 | ai-*, wo-*, mc-*, kn-*, fa-* | остальные книги | ~450 000 | |
 
 Полная картина — `node tools/export.mjs` без аргументов.
+
+## Публикация
+
+- Перевод опубликован в репозитории системы: https://github.com/guvatara/magical-kitties — релиз **v0.42.0** (2026-12-26).
+- Синхронизация: `/home/guvatara/bin/sync_mk_github.sh` (в репо не попадают сканы `comic-big`, `gm-kit`, `maps` и `assets/ru-sheets`).
+- Внимание: в скрипте `set -euo pipefail` + `git status --short | head -20` даёт SIGPIPE и обрывает его до коммита — коммитить/пушить вручную.
