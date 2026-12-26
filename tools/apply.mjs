@@ -8,7 +8,7 @@ import { cpSync, rmSync, existsSync } from 'node:fs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 // Путь к пакам системы: переменная окружения MK_PACKS или путь по умолчанию.
-const PACKS = process.env.MK_PACKS || '/home/guvatara/foundrynewdata/Data/systems/magical-kitties/packs';
+const PACKS = process.env.MK_PACKS || path.join(process.env.HOME || '.', 'foundrynewdata/Data/systems/magical-kitties/packs');
 const WORK = path.join(ROOT, 'work');
 const BACK = path.join(ROOT, 'backups');
 
