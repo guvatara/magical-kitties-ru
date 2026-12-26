@@ -1,41 +1,63 @@
-# Перевод компендиумов Magical Kitties на русский
+# Magical Kitties — русский перевод компендиумов
 
-Система: `/home/guvatara/foundrynewdata/Data/systems/magical-kitties` (прод), репо-копия `/home/guvatara/git/magical-kitties`.
+Русская локализация **компендиумов** (паков) неофициальной системы
+[Magical Kitties Save the Day для Foundry VTT](https://github.com/guvatara/magical-kitties):
+враги, катастрофы, локации, персонажи, Проблемы и рецепты приключений всех пяти линеек
+(книга правил, River City, Wild Ones, Марсианская колония, Kitty Noir / Город Заката, Фантастика),
+плюс остаточный английский в силах и талантах.
 
-## Что уже переведено
+Готовый перевод уже лежит в релизе системы (начиная с **v0.42.0**). Здесь — **инструмент**,
+**глоссарий** и **тексты перевода**, чтобы перевод можно было править и повторять.
 
-Правила/листы интерфейса — в `lang/ru.json`. Паки `talents`, `powers`, `flaws`, `pu-powers` — переведены (двуязычно: RU + EN под `<hr />`, у предметов `flags.bilingual`).
+## Что здесь
 
-Остальные паки (приключения, локации, враги, катастрофы, проблемы, персонажи) — на английском; их и переводим.
+| Путь | Что это |
+| --- | --- |
+| `tools/export.mjs` | Экспорт непереведённых строк из LevelDB-паков в `work/<pack>.json` |
+| `tools/apply.mjs` | Запись перевода `work/<pack>.ru.json` в LevelDB-паки (с бэкапом и флагом `flags.mkRu`) |
+| `glossary.md` | Термины, имена и названия (единая терминология по линейкам) |
+| `work/<pack>.json` | Строки, найденные экспортом как непереведённые (у завершённых паков — пустой список) |
+| `work/<pack>.ru.json` | Сам перевод: `{ "<key>": { "name": "...", "notes": "...", "content": "..." } }` |
+| `backups/` | Бэкапы LevelDB-паков перед записью (в git не входит) |
 
 ## Конвейер
 
-```
-node tools/export.mjs <pack>   # → work/<pack>.json: ключи LevelDB + англ. строки без кириллицы
-# перевод пишется в work/<pack>.ru.json: { "<key>": { "name": "...", "notes": "...", ... } }
-node tools/apply.mjs <pack>    # бэкап пака в backups/ и запись перевода в LevelDB
+```bash
+export MK_PACKS="$HOME/foundrynewdata/Data/systems/magical-kitties/packs"   # путь к пакам системы
+
+node tools/export.mjs <pack>   # → work/<pack>.json: ключи LevelDB + строки на английском
+# перевод пишется в work/<pack>.ru.json: { "<key>": { "name": "...", "notes": "...", "content": "..." } }
+node tools/apply.mjs <pack>    # бэкап пака в backups/ → запись в LevelDB → flags.mkRu = true
 node tools/export.mjs          # сводка: сколько строк/знаков осталось
 ```
 
-- Скрипты требуют `classic-level`; `node_modules` в проекте — симлинк на `/home/guvatara/foundry/node_modules`.
-- `apply.mjs` ставит `flags.mkRu = true` на переведённые документы.
-- Перевод замещает английский текст (оригинал остаётся в `work/<pack>.json` и в истории git).
-- После записи в паки **перезапустить Foundry** (`pm2 restart foundry`), иначе он отдаёт старые данные паков.
+- Скрипты требуют пакет `classic-level` (`npm i classic-level` или симлинк на `node_modules` Foundry).
+- Перевод **замещает** английский текст в документе; оригинал остаётся в истории git
+  (и в репозитории системы до релиза v0.42.0).
+- `apply.mjs` ставит `flags.mkRu = true` на переведённые документы — по нему видно, что документ
+  переведён, и удобно делать выборочные проверки/откаты.
 - Откат: `backups/<pack>-<время>/` → `cp -a` обратно в `packs/`.
+- После записи в паки **перезапустите Foundry** (`pm2 restart foundry` или Service Manager),
+  иначе он отдаёт старые данные паков.
 
-## Поля, которые переводятся
+### Какие поля переводятся
 
-- `!actors!` (foe, disaster): `name`, `category`, `reactions`, `notes`, `ingredients`, `difficulty.note` (`note`).
-- `!journal!` / `!folders!` (JournalEntry): `name`.
-- `!journal.pages!` (страницы журналов): `name`, `text.content` (HTML).
-- `!items!`: `name`, `description`.
+- `!actors!` (враг, катастрофа): `name`, `category`, `reactions`, `notes`, `ingredients`, `difficulty.note`.
+- `!journal!` / `!folders!`: `name`.
+- `!journal.pages!`: `name`, `text.content` (HTML).
+- `!items!`: `name`, `system.description`.
 
-## Порядок работы
+### Что экспорт не трогает
 
-1. Экспортировать пак, перевести целиком (термины — `glossary.md`), применить, проверить `export.mjs` (0 строк).
-2. Затем следующий пак. В `backups/` после применения — точки отката.
+- Двуязычные имена вида `Русское (English)` у сил, талантов и недостатков — так и задумано.
+- Заголовки-названия книг (`Power Up!`).
+- Паки `comic-big` и `gm-kit` — это сканы (комикс, ширма, воркбук), текста в них нет.
+- Двуязычные паки `powers` / `talents` / `flaws` / `pu-powers`: переведена только оставшаяся
+  английская проза (их сводки и имена уже были двуязычными).
 
 ## Статус
+
+Экспорт: **0 строк** — компендиумы переведены полностью (2026-12-26, релиз системы v0.42.0).
 
 | пак | что это | объём (знаков) | статус |
 |---|---|---|---|
@@ -76,14 +98,20 @@ node tools/export.mjs          # сводка: сколько строк/зна�
 | powers | Остаточный английский в 9 силах переведён (двуязычные имена сохранены) | 14 566 | готово |
 | talents | Описание «Атлет» очищено от английского дубля | 164 | готово |
 | maps | 4 сцены-карты переименованы по-русски (остальные имена — технические) | — | готово |
-| comic-big | Комикс «Большое приключение» (35 страниц-картинок) | — | не переводится: только сканы, текста нет (исключён из экспорта) |
-| gm-kit | ГМ-кит: ширма, листы персонажа, рабочая тетрадь (37 страниц-картинок) | — | не переводится: сканы; листы персонажа уже в ru-версии (`assets/ru-sheets/`) |
-| ai-*, wo-*, mc-*, kn-*, fa-* | остальные книги | ~450 000 | |
+| comic-big | Комикс «Большое приключение» (35 страниц-картинок) | — | не переводится: сканы, текста нет |
+| gm-kit | ГМ-кит: ширма, листы персонажа, рабочая тетрадь (37 страниц-картинок) | — | не переводится: сканы; листы персонажа уже в ru-версии |
 
 Полная картина — `node tools/export.mjs` без аргументов.
 
-## Публикация
+## Связанные репозитории
 
-- Перевод опубликован в репозитории системы: https://github.com/guvatara/magical-kitties — релиз **v0.42.0** (2026-12-26).
-- Синхронизация: `/home/guvatara/bin/sync_mk_github.sh` (в репо не попадают сканы `comic-big`, `gm-kit`, `maps` и `assets/ru-sheets`).
-- Внимание: в скрипте `set -euo pipefail` + `git status --short | head -20` даёт SIGPIPE и обрывает его до коммита — коммитить/пушить вручную.
+- [guvatara/magical-kitties](https://github.com/guvatara/magical-kitties) — сама система для Foundry VTT
+  (в релизе с v0.42.0 — этот перевод).
+
+## Лицензия и атрибуция
+
+Текст правил Magical Kitties Save the Day открыт под
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) («Magical Kitties Open License»,
+https://atlas-games.com/openkitties). Переводы и инструменты в этом репозитории — производные работы
+и распространяются под той же лицензией; подробности в [NOTICE.md](NOTICE.md) и [LICENSE.md](LICENSE.md).
+Проект не связан с Trident, Inc. / Atlas Games и ими не одобрен.

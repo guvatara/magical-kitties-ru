@@ -1,11 +1,15 @@
 // Экспорт текстов паков magical-kitties для перевода.
-// Запуск: cd /home/guvatara/projects/mk-ru-compendium && node tools/export.mjs <pack> [<pack>...]
+// Запуск (из корня проекта): node tools/export.mjs <pack> [<pack>...]
 // Без аргументов — сводка по всем пакам.
 import { ClassicLevel } from 'classic-level';
 import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const PACKS = '/home/guvatara/foundrynewdata/Data/systems/magical-kitties/packs';
-const WORK = '/home/guvatara/projects/mk-ru-compendium/work';
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+// Путь к пакам системы: переменная окружения MK_PACKS или путь по умолчанию.
+const PACKS = process.env.MK_PACKS || '/home/guvatara/foundrynewdata/Data/systems/magical-kitties/packs';
+const WORK = path.join(ROOT, 'work');
 // Строка «на английском»: латиницы заметно больше, чем кириллицы (слово/фраза),
 // либо латиницы >= 20 знаков и кириллицы меньше половины (смешанный текст).
 const needs = (s) => {

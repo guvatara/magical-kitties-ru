@@ -1,12 +1,16 @@
 // Применяет перевод work/<pack>.ru.json в LevelDB-пак (с бэкапом пака).
-// Запуск: cd /home/guvatara/projects/mk-ru-compendium && node tools/apply.mjs <pack> [<pack>...]
+// Запуск (из корня проекта): node tools/apply.mjs <pack> [<pack>...]
 import { ClassicLevel } from 'classic-level';
 import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { cpSync, rmSync, existsSync } from 'node:fs';
 
-const PACKS = '/home/guvatara/foundrynewdata/Data/systems/magical-kitties/packs';
-const WORK = '/home/guvatara/projects/mk-ru-compendium/work';
-const BACK = '/home/guvatara/projects/mk-ru-compendium/backups';
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+// Путь к пакам системы: переменная окружения MK_PACKS или путь по умолчанию.
+const PACKS = process.env.MK_PACKS || '/home/guvatara/foundrynewdata/Data/systems/magical-kitties/packs';
+const WORK = path.join(ROOT, 'work');
+const BACK = path.join(ROOT, 'backups');
 
 function merge(doc, t) {
   const changes = [];
