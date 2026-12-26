@@ -1,3 +1,5 @@
 node_modules
 backups/
-work/*.json.bak
+# результаты экспорта (создаются заново); в репо лежат только переводы *.ru.json
+work/*.json
+!work/*.ru.json
