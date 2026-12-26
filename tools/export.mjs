@@ -19,6 +19,8 @@ const needs = (s) => {
   return s.length < 90 && lat >= 3 && cyr <= lat * 0.5;
 };
 const isText = needs;
+// Паки без текста для перевода: комикс — только картинки-страницы, сверка.
+const SKIP = new Set(['comic-big']);
 const hasCyr = (s) => /[А-Яа-яЁё]/.test(s || '');
 
 function units(key, doc) {
@@ -55,6 +57,7 @@ const args = process.argv.slice(2);
 if (!args.length) {
   let rows = [];
   for (const p of fs.readdirSync(PACKS).sort()) {
+    if (SKIP.has(p)) continue;
     const u = await scan(p);
     const chars = u.reduce((a, x) => a + Object.values(x.strings).join('').length, 0);
     const done = fs.existsSync(`${WORK}/${p}.ru.json`) ? Object.keys(JSON.parse(fs.readFileSync(`${WORK}/${p}.ru.json`, 'utf8'))).length : 0;
