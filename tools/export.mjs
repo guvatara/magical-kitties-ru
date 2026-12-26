@@ -13,11 +13,16 @@ const needs = (s) => {
   const lat = (s.match(/[A-Za-z]/g) || []).length;
   const cyr = (s.match(/[А-Яа-яЁё]/g) || []).length;
   if (lat < 2 || s.trim().length < 2) return false;
+  if (BILINGUAL.test(s.trim()) || KEEP.has(s.trim())) return false;
   if (cyr === 0) return true;
   if (lat >= 20 && cyr < lat * 0.5) return true;
   // короткие подписи/имена: «Chemical Spill — ранг 3»
   return s.length < 90 && lat >= 3 && cyr <= lat * 0.5;
 };
+// Двуязычные имена «Русское (English)» — так и задумано, не трогаем.
+const BILINGUAL = /^[А-Яа-яЁё][^()]*\([A-Za-z][^()]*\)$/;
+// Названия-заголовки книги/дополнения, оставленные как есть.
+const KEEP = new Set(['Power Up!']);
 const isText = needs;
 // Паки без текста для перевода: комикс и ГМ-кит — только картинки-страницы.
 const SKIP = new Set(['comic-big', 'gm-kit']);
